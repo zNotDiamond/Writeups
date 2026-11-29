@@ -8,10 +8,10 @@
 
 | Platform                                                       | Organisation                                                                                                                           | Folder                                                         |
 | :------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------- |
-| [TryHackMe](https://tryhackme.com/p/zNotDiamond)               | **Rooms**: Walkthroughs that are guided labs/lessons teaching a specific cyber topic.<br>**Challenges**: Rooms with little to no help. | `TryHackMe/Rooms` <br><br>`TryHackMe/Challenges`           |
-| [Root-Me](https://www.root-me.org/zNotDiamond-1123460?lang=en) | Separated into **categories** (Cryptanalyse, Web-Client...)                                                                            | `Root-Me/Cryptanalyse`, `Root-Me/Web-Client` (...)             |
-| [CryptoHack](https://cryptohack.org/user/zNotDiamond)          | Separated by the **topic** (Elliptic Curves, Diffie-Helman...)                                                                         | `Cryptohack/Elliptic Curves`, `Cryptohack/Diffie-Helman` (...) |
-| [Hackropole](https://hackropole.fr)                            | Separated into **categories** (same thing as Root-Me)                                                                                  | `Hackropole/Cryptanalyse`, `Hackropole/Forensics` (...)        |
+| [TryHackMe](https://tryhackme.com/p/zNotDiamond)               | **Rooms**: Walkthroughs that are guided labs/lessons teaching a specific cyber topic.<br>**Challenges**: Rooms with little to no help. | TryHackMe/Rooms <br><br>TryHackMe/Challenges          |
+| [Root-Me](https://www.root-me.org/zNotDiamond-1123460?lang=en) | Separated into **categories** (Cryptanalyse, Web-Client...)                                                                            | Root-Me/Cryptanalyse, Root-Me/Web-Client (...)             |
+| [CryptoHack](https://cryptohack.org/user/zNotDiamond)          | Separated by the **topic** (Elliptic Curves, Diffie-Helman...)                                                                         | Cryptohack/Elliptic Curves, Cryptohack/Diffie-Helman (...) |
+| [Hackropole](https://hackropole.fr)                            | Separated into **categories** (same thing as Root-Me)                                                                                  | Hackropole/Cryptanalyse, Hackropole/Forensics (...)        |
 
 ## Notes
 
